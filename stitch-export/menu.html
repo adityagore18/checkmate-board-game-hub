@@ -1,0 +1,320 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,600;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-secondary-fixed-variant": "#653d1e",
+                  "on-primary-fixed-variant": "#364c3c",
+                  "surface-container-low": "#f6f3ec",
+                  "on-secondary": "#ffffff",
+                  "surface-dim": "#dcdad3",
+                  "inverse-on-surface": "#f3f0ea",
+                  "primary-container": "#1b3022",
+                  "background": "#fcf9f2",
+                  "secondary": "#805533",
+                  "error-container": "#ffdad6",
+                  "on-tertiary": "#ffffff",
+                  "inverse-surface": "#31312c",
+                  "surface-container": "#f0eee7",
+                  "secondary-fixed": "#ffdcc5",
+                  "on-tertiary-fixed-variant": "#7c2e00",
+                  "on-tertiary-container": "#f26a1e",
+                  "surface-container-highest": "#e5e2db",
+                  "secondary-fixed-dim": "#f4bb92",
+                  "on-surface-variant": "#434843",
+                  "surface-container-high": "#ebe8e1",
+                  "on-primary-fixed": "#0b2013",
+                  "on-error-container": "#93000a",
+                  "tertiary-fixed": "#ffdbcd",
+                  "tertiary": "#2f0d00",
+                  "error": "#ba1a1a",
+                  "outline": "#737973",
+                  "on-secondary-fixed": "#301400",
+                  "on-background": "#1c1c18",
+                  "primary": "#061b0e",
+                  "primary-fixed-dim": "#b4cdb8",
+                  "on-tertiary-fixed": "#351000",
+                  "on-secondary-container": "#794e2e",
+                  "surface-variant": "#e5e2db",
+                  "surface-bright": "#fcf9f2",
+                  "on-primary-container": "#819986",
+                  "on-error": "#ffffff",
+                  "on-surface": "#1c1c18",
+                  "secondary-container": "#fdc39a",
+                  "tertiary-fixed-dim": "#ffb595",
+                  "tertiary-container": "#501b00",
+                  "surface-tint": "#4d6453",
+                  "surface-container-lowest": "#ffffff",
+                  "primary-fixed": "#d0e9d4",
+                  "outline-variant": "#c3c8c1",
+                  "surface": "#fcf9f2",
+                  "on-primary": "#ffffff",
+                  "inverse-primary": "#b4cdb8"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "container-padding-mobile": "20px",
+                  "gutter": "24px",
+                  "container-padding-desktop": "40px",
+                  "unit": "8px",
+                  "grid-columns": "12"
+          },
+          "fontFamily": {
+                  "headline-md": ["Literata"],
+                  "display-lg": ["Literata"],
+                  "display-lg-mobile": ["Literata"],
+                  "label-sm": ["Be Vietnam Pro"],
+                  "body-md": ["Be Vietnam Pro"],
+                  "body-lg": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+                  "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                  "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                  "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .parchment-texture {
+      background-color: #fcf9f2;
+      background-image: radial-gradient(#ebe8e1 0.5px, transparent 0.5px);
+      background-size: 24px 24px;
+    }
+    .inner-glow {
+      box-shadow: inset 0 0 40px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background parchment-texture">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-background docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center px-10 h-24">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Checkmate</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">Library</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">Tournaments</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-secondary font-label-sm text-label-sm" href="#">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">About</a>
+</nav>
+<button class="bg-tertiary-container text-on-tertiary-container px-6 py-3 rounded-lg font-label-sm text-label-sm active:scale-95 transition-transform duration-150 shadow-[0_4px_0_0_#501b00] hover:bg-tertiary hover:text-white transition-colors">
+        Book a Table
+      </button>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-10 py-16">
+<!-- Hero Section -->
+<section class="mb-20 text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Fuel Your Strategy</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">From light snacks to hearty sandwiches, our menu is designed to keep you focused on the board. All ingredients are locally sourced and prepared fresh daily.</p>
+</section>
+<!-- Signature Snacks (Bento Style Layout) -->
+<section class="mb-24">
+<div class="flex items-center gap-4 mb-10">
+<span class="h-px flex-1 bg-outline-variant"></span>
+<h2 class="font-headline-md text-headline-md text-primary">Signature Snacks</h2>
+<span class="h-px flex-1 bg-outline-variant"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Feature Card -->
+<div class="md:col-span-8 bg-surface-container rounded-xl overflow-hidden border border-secondary/20 shadow-sm group">
+<div class="flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A gourmet Grandmaster Grilled Cheese sandwich served on a rustic wooden board. The sourdough bread is golden brown and toasted perfectly, with oozing melted artisanal cheddar and gruyere cheeses visible. Beside the sandwich is a small porcelain bowl of creamy tomato basil soup. The lighting is warm and atmospheric, evoking a cozy library cafe vibe with forest green accents in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh5E8fxhZuxN7BoHQc4QKf7DWVu1nKJl894IVXwrD_yGHZ4OyEdD6MKod0wCZUxsb2niyrxk-tE--NLRcAdIMfZV1KAovWNRss0wTdcjkmZvZLgz-scKTQmtpF2YeqnsWqi3HkUUqqqqvLafZUQ_1sU9SaV8aGfAzGOF-G0sYofDmmPpkJN3XJZNlqCTKcwq4WGFQRQbVoojUGmPATuSIc-k41uW0apq3o0m7dRdtNV-DhO7wW-MIo1gmazPV5JWGBJmOZb9Wf7Fk"/>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-center">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Grandmaster Grilled Cheese</h3>
+<span class="font-headline-md text-headline-md text-secondary">$14.00</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Triple-cream brie, aged sharp cheddar, and caramelized onion jam on thick-cut sourdough. Served with a shot of roasted tomato bisque.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary text-surface-container-lowest rounded-full font-label-sm text-label-sm">Signature</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-label-sm text-label-sm">Vegetarian</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container rounded-xl p-8 border border-secondary/20 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Knight's Nachos</h3>
+<span class="font-headline-md text-headline-md text-secondary">$12.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Hand-cut corn chips topped with three-cheese blend, pickled jalapeños, black beans, and our house-made 'Castle' salsa.</p>
+</div>
+<img class="mt-6 rounded-lg h-48 w-full object-cover inner-glow" data-alt="A platter of Knight's Nachos presented in a shallow ceramic dish. The chips are colorful corn varieties, piled high with melted white queso, vibrant green jalapeños, and dark black beans. A dollop of red salsa sits on top. The photo is taken from a top-down perspective on a dark wood tabletop, with soft ambient light creating a sophisticated tabletop gaming atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI-gHWEzf3i8AGQE6NMNbMFaPmiAH0slFF2FXh-eXpOF7KAL-4O_x6qTM4Q0UExKWf5bZ2EQN5PN1QwVeTgQGitmiNPE9IGgwzl7LlaxFj16VxMC6j-2YKswexnAmehqaybzOl9igaVkxPGLULwx9kClBLqIFRD5UG_Se55Yh7y1siC-q9nZmLPykEUNramYXWc9VbFQXrdJqQKOd8HVC3E-neVx_wV6Z3wl5C5OqoDuJU_2CF9F2zOKrQ6-qd5hxbs0Fp6TEjPN4"/>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-surface-container rounded-xl p-8 border border-secondary/20 shadow-sm flex flex-col justify-between">
+<img class="mb-6 rounded-lg h-48 w-full object-cover inner-glow" data-alt="A small wooden bowl filled with high-quality roasted nuts and dark chocolate pieces, labeled as Scholar's Trail Mix. The bowl sits next to an open chess board on a green felt surface. The lighting is focused and warm, highlighting the textures of the walnuts, almonds, and dried cranberries, creating a mood of intellectual focus and comfort." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG2_phk9gfMW4XgMWl9f63-Yh-qep5S-3vsz1BV7XBpuLntlpYPDMP3NwOMvo3aDFEPb3vFaSQR6j3fIl252wn2M2AkI1XETfLaUX89ua4aKLK8B4BHZDNGg0wP5DQqnEOXKzgWV3ZS-cnErmRrXSha03wBdw9zdpKXtd4EE_0d-qdCVZvy4qxucZZCALUUTay2uZnCFLF_FGsiNpeat6pQPxN7F8swsJE_whKKAGTUKB55xI9pKvzL-mxnWcpL9fOwd-Bif2Od4E"/>
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Scholar's Trail Mix</h3>
+<span class="font-headline-md text-headline-md text-secondary">$8.00</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">A brain-boosting blend of roasted almonds, dark chocolate chunks, dried cranberries, and pumpkin seeds.</p>
+</div>
+</div>
+<!-- Small Card 3 -->
+<div class="md:col-span-8 bg-surface-container rounded-xl p-8 border border-secondary/20 shadow-sm flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Pawn's Pretzel Bites</h3>
+<span class="font-headline-md text-headline-md text-secondary">$9.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Warm, buttery soft pretzel nuggets dusted with coarse sea salt. Served with a side of warm Forest Green beer cheese dip.</p>
+</div>
+<div class="w-full md:w-1/3">
+<img class="rounded-lg h-32 w-full object-cover inner-glow" data-alt="Soft pretzel bites golden and glistening with butter, served in a small basket lined with parchment paper. A small ceramic pot of dark green herb-infused cheese dip sits beside them. The background is a soft-focus cafe interior with wooden shelves and books, using a sophisticated color palette of cream and deep forest green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaA2KE6Meb4AfUoOSvzSMO5scpEcy3S3afbbroieCWDqNj6CoPChTouz_WSFbW6sEWFFscUZly_XoimMnXi8cLe6uFr-ORwvYoBIABEQipv-4X8ldqfYdVaD-uRNPBrJx4jea2WF52ElTbBLGI5g4t4YyhUz8u8ZI0gSWQyeSiHUduNzil808nMv_hCpKqxs52t_EELe_KFFENi2hgo0mwKk-dMHnZndRStZr6Uz-6HkU-5S9D6cC_q5d84AajoTc3Eqp_IKMMejM"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Coffee & Signature Drinks (Two Column Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<!-- Craft Coffee -->
+<section>
+<div class="flex items-center gap-4 mb-10">
+<h2 class="font-headline-md text-headline-md text-primary">Craft Coffee</h2>
+<span class="h-px flex-1 bg-outline-variant"></span>
+</div>
+<div class="space-y-8">
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">King's Espresso</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Single origin roast with notes of cocoa and cherry.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$4.50</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Opening Gambit Latte</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Honey, lavender, and oat milk.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$6.50</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Stalemate Cold Brew</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">18-hour steep, served over a single giant ice sphere.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$5.75</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Checkmate Flat White</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Velvety micro-foam over a double ristretto shot.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$5.25</span>
+</div>
+</div>
+</section>
+<!-- Signature Drinks -->
+<section>
+<div class="flex items-center gap-4 mb-10">
+<h2 class="font-headline-md text-headline-md text-primary">Signature Drinks</h2>
+<span class="h-px flex-1 bg-outline-variant"></span>
+</div>
+<div class="space-y-8">
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Checkmate Cocoa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Dark chocolate, sea salt, and house-made marshmallow.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$7.00</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Queen's Gambit Tea</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Earl Grey, vanilla bean syrup, and steamed milk.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$6.25</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">The En Passant Spritz</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sparkling water, elderflower, cucumber, and mint.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$6.50</span>
+</div>
+<div class="flex justify-between items-end border-b border-dotted border-outline pb-2">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary">Castle Rooibos</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Red bush tea with cinnamon and orange zest.</p>
+</div>
+<span class="font-headline-md text-headline-md text-secondary">$5.50</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Featured Drink Card -->
+<section class="mt-24 bg-primary text-on-primary rounded-xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="md:w-1/2 p-12">
+<span class="font-label-sm text-label-sm text-primary-fixed-dim tracking-widest uppercase mb-4 block">Seasonal Feature</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Checkmate Cocoa</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8">Our signature hot chocolate is more than just a drink—it's a ritual. We use 70% dark Belgian chocolate, melted slowly into whole milk, topped with a marshmallow hand-torched to order.</p>
+<button class="bg-secondary text-white px-8 py-4 rounded-lg font-label-sm text-label-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors duration-200">
+          Order Now
+        </button>
+</div>
+<div class="md:w-1/2 h-[400px] w-full">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of the Checkmate Cocoa in a matte dark green ceramic mug. The rich, dark chocolate liquid is topped with a large, perfectly toasted marshmallow that has a golden-brown caramelized surface. Fine sea salt crystals are visible on top. The background is dark and moody, suggesting a sophisticated library setting with the soft glow of a table lamp reflecting off the mug." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsMUVNifkfXa3ruUb5nA9_9hi80hN1JJDZO7CYG2YxfyTmjNIu3dOXb1vwBDaYx0Dksv21PlefsDQrA4CtHAIxUBREqfLPEQE928ea3fAbZ3E9mOecdgJRU9tu8JQwXjeAQT4HGV-yzeUZb5V0YfKJf_LtuM-8E7cWJsrkfVn_wGJxGB9xEC5dLOqGVp617r499AAYzoOvdgtuHNkPaOTGBVEAh0Wq52feAaYYeIhMKM04mZ73JeOADLZ-queaZ9x9QWQHlBjlAbc"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-on-primary-fixed full-width bottom-0 mt-20">
+<div class="w-full py-16 px-10 flex flex-col md:flex-row justify-between items-start gap-8 max-w-[1200px] mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-display-lg text-display-lg text-surface dark:text-surface-bright">Checkmate</div>
+<p class="text-on-primary-container dark:text-on-primary-fixed-variant font-body-md text-body-md max-w-xs">
+          Your neighborhood board game café. Crafting memories one move at a time.
+        </p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<h5 class="text-secondary-fixed font-bold font-label-sm text-label-sm">Explore</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant font-medium hover:text-tertiary-fixed transition-colors duration-200 font-label-sm text-label-sm" href="#">Privacy Policy</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant font-medium hover:text-tertiary-fixed transition-colors duration-200 font-label-sm text-label-sm" href="#">Terms of Service</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant font-medium hover:text-tertiary-fixed transition-colors duration-200 font-label-sm text-label-sm" href="#">Contact Us</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-secondary-fixed font-bold font-label-sm text-label-sm">Connect</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant font-medium hover:text-tertiary-fixed transition-colors duration-200 font-label-sm text-label-sm" href="#">Careers</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant font-medium hover:text-tertiary-fixed transition-colors duration-200 font-label-sm text-label-sm" href="#">Gift Cards</a>
+</nav>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-10 py-8 border-t border-on-primary-container/20">
+<p class="text-on-primary-container/60 font-label-sm text-label-sm text-center md:text-left">
+        © 2024 Checkmate Board Game Café. All rights reserved.
+      </p>
+</div>
+</footer>
+</body></html>

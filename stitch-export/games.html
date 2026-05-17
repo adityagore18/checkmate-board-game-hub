@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "on-primary-fixed-variant": "#364c3c",
+                        "surface-container-low": "#f6f3ec",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dcdad3",
+                        "inverse-on-surface": "#f3f0ea",
+                        "primary-container": "#1b3022",
+                        "background": "#fcf9f2",
+                        "secondary": "#805533",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#31312c",
+                        "surface-container": "#f0eee7",
+                        "secondary-fixed": "#ffdcc5",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "on-tertiary-container": "#f26a1e",
+                        "surface-container-highest": "#e5e2db",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "on-surface-variant": "#434843",
+                        "surface-container-high": "#ebe8e1",
+                        "on-primary-fixed": "#0b2013",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbcd",
+                        "tertiary": "#2f0d00",
+                        "error": "#ba1a1a",
+                        "outline": "#737973",
+                        "on-secondary-fixed": "#301400",
+                        "on-background": "#1c1c18",
+                        "primary": "#061b0e",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "on-tertiary-fixed": "#351000",
+                        "on-secondary-container": "#794e2e",
+                        "surface-variant": "#e5e2db",
+                        "surface-bright": "#fcf9f2",
+                        "on-primary-container": "#819986",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1c1c18",
+                        "secondary-container": "#fdc39a",
+                        "tertiary-fixed-dim": "#ffb595",
+                        "tertiary-container": "#501b00",
+                        "surface-tint": "#4d6453",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#d0e9d4",
+                        "outline-variant": "#c3c8c1",
+                        "surface": "#fcf9f2",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#b4cdb8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding-mobile": "20px",
+                        "gutter": "24px",
+                        "container-padding-desktop": "40px",
+                        "unit": "8px",
+                        "grid-columns": "12"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Literata"],
+                        "display-lg": ["Literata"],
+                        "display-lg-mobile": ["Literata"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .card-lift {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px -5px rgba(128, 85, 51, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center px-10 h-24">
+<div class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Checkmate</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-headline-md text-headline-md text-primary font-bold border-b-2 border-secondary hover:text-secondary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Library</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant font-medium hover:text-secondary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Tournaments</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant font-medium hover:text-secondary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Menu</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant font-medium hover:text-secondary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">About</a>
+</nav>
+<button class="bg-tertiary-container text-on-tertiary-container px-6 py-3 rounded-lg font-label-sm text-label-sm shadow-[0_4px_0_0_rgba(80,27,0,1)] active:translate-y-1 active:shadow-none transition-all">
+                Book a Table
+            </button>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-10 py-16">
+<!-- Hero Section -->
+<section class="mb-12">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Board Game Library</h1>
+<p class="text-on-surface-variant max-w-2xl font-body-lg text-body-lg">Explore our curated collection of over 500 tabletop titles. From deep strategy epics to lighthearted party favorites, find your next challenge or conversation starter.</p>
+</section>
+<!-- Filters & Search -->
+<section class="mb-12 flex flex-col md:flex-row gap-6 items-end">
+<div class="flex-grow w-full">
+<label class="font-label-sm text-label-sm block mb-2 text-secondary">Search Library</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container border-b-2 border-secondary focus:border-primary outline-none font-body-md transition-colors rounded-t-lg" placeholder="Find a game by title or theme..." type="text"/>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 md:pb-0">
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-label-sm text-label-sm whitespace-nowrap">All Games</button>
+<button class="bg-surface-container text-on-surface-variant hover:bg-surface-container-high px-6 py-3 rounded-full font-label-sm text-label-sm transition-colors whitespace-nowrap">Strategy</button>
+<button class="bg-surface-container text-on-surface-variant hover:bg-surface-container-high px-6 py-3 rounded-full font-label-sm text-label-sm transition-colors whitespace-nowrap">Family</button>
+<button class="bg-surface-container text-on-surface-variant hover:bg-surface-container-high px-6 py-3 rounded-full font-label-sm text-label-sm transition-colors whitespace-nowrap">Party</button>
+<button class="bg-surface-container text-on-surface-variant hover:bg-surface-container-high px-6 py-3 rounded-full font-label-sm text-label-sm transition-colors whitespace-nowrap">Two-Player</button>
+</div>
+</section>
+<!-- Games Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Game Card 1 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="Everdell Board Game" class="w-full h-full object-cover" data-alt="A macro close-up photograph of a highly detailed board game set in a whimsical forest, featuring miniature wooden critters and a giant 3D cardboard tree. The lighting is warm and golden, reminiscent of a cozy afternoon in a sunlit café. The aesthetic is tactile and organic, with lush greens and earthy browns dominating the color palette. High-end professional photography style with a shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOdtYeLQ7wMw_80mJFrMDEIYrAF7DWfftZpv9fxuXCu78tTIHYLw_4N4gTiWXix9rPTY9EjthONVgrfTNNKIUKpCDdUbpxojeWQBZqhGX5e_3SI009BBQYJ-yOzRNr3Ji-UO5H1oEp3V1nxdMrnY6jA0bxl_RB-xQLaNB7YHFHLYXs4VDIUF3ItM4FECv4T79LEx-C0PL-KuRoz5dhHOMXkZ340DqQ6Wo_QpSCYnhVmMJaHQreGeixuRrruCVbmKkz6_Tcq67jYbU"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Strategy</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Everdell</h3>
+<span class="font-label-sm text-label-sm text-secondary">A+</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">1-4 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">60-90m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 2.8/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Game Card 2 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="Catan Board Game" class="w-full h-full object-cover" data-alt="An overhead flat-lay shot of a classic hexagonal tile board game arranged on a dark wooden table. The tiles feature vibrant illustrations of mountains, forests, and wheat fields in a sophisticated, painterly style. Soft ambient café lighting creates gentle highlights on the plastic settlements and roads. The atmosphere is social and inviting, emphasizing the communal joy of tabletop gaming in a modern lounge environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4XSRmyNnMaWxA6fM23koGEn_lUgZ2Vu97hD95hyjQydTvXfJS_Rq7yPxIjNgp8ERWaGoJiysrw2mj502Jts9ceBLRejM4DsSWq9LZjtDRV3bgn-FluhA0laK9qh_w8adK_Q4q9Tqm9GYQgAMfbxT_Doj-19HBVFuhXrFFllCsmhIaUGTuYcL5HYV4emmC5f1NpuwQGuX9QkKHkZX1av2I3R6Oyq_DkH24qvcX_9oLoGLOxKJL4p1VdbIqh6asB-i-qxLjB1Nc7rU"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Family</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Catan</h3>
+<span class="font-label-sm text-label-sm text-secondary">Classic</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">3-4 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">60-120m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 2.3/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Game Card 3 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="7 Wonders Duel" class="w-full h-full object-cover" data-alt="A focused close-up of two-player board game cards and tokens themed around ancient civilizations and mythology. The cards feature elegant gold-foil accents and intricate historical illustrations. The scene is set on a rich, felt-lined gaming table under focused, warm pendant lighting. The visual style is premium and intellectual, utilizing a palette of deep blues, golds, and parchment creams for a sophisticated gaming atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY4QdS5nxR_SlWrGc4IDFvQZbk_1jpRvZds78r3HRD-0lkZSATgt2yYpz6q41ZoDq5Skg5OasbUC8H-NDoPUS17WlE3wkDmX-R48jPggxpMgCME4mPf9JH0-3-Yo2NSm3DyWG758bmJaWtlILNNdxCtwvxBMr8T-pK9PoVa2IF07OkSmVwdLlSxZgR36O3BhkdqJsKFIiCXlbBw3u8HmNPbmSYfGYJHXXkzsRwan7f0UsmwXMdBRQZvd-LWrDV-DI1CsXYFOzV1Ws"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Two-Player</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">7 Wonders Duel</h3>
+<span class="font-label-sm text-label-sm text-secondary">Expert</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">2 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">30m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 2.2/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Game Card 4 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="Codenames" class="w-full h-full object-cover" data-alt="A dynamic shot of a party game in progress, featuring a grid of word cards on a light cream surface. Minimalist wooden blocks stand next to the cards, and the background shows the blurred interior of a cozy, modern café with warm wood textures and library-style bookshelves. The lighting is soft and diffused, creating a welcoming, communal mood focused on intellectual play and social interaction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmkx7NOOtjne4Joko0Mp3ffmn5OrL1Unubp7v-lqW63X0oSRc4q5mgaltv9cDdm33TTEdcy1MeCdTVAOAN-tUXYLXhyKocu3NFZUdJ_x043EP5a628z5ZaHNrSv9hyibtwzYxz1pItX4KUBxoUbxZUA-p4drih3WQcy_uIxgQAclMswbyo_qLC3CC2KwqSCE3-n-e4eFzxp7A72k2DuzlAjf_Vp6X197rqtS4ZW8iAECNbuS8Bi40tmJXhiqdv4vvcvT7aFqfre-U"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Party</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Codenames</h3>
+<span class="font-label-sm text-label-sm text-secondary">Crowd Fav</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">2-8 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">15-30m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 1.3/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Game Card 5 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="Wingspan" class="w-full h-full object-cover" data-alt="A beautiful tabletop arrangement of a nature-themed board game featuring high-quality bird illustrations on cards, colorful egg-shaped tokens, and a wooden dice tower shaped like a birdhouse. The aesthetic is clean and modern yet deeply tactile, with a palette of soft pastels, sky blues, and natural wood tones. The lighting is crisp and bright, highlighting the premium quality of the game components and the serene, library-like café atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoiwoYMQrILJ0_f22nyx_IOOXw2lTWJQB5wmlyzz7BGcVN7XT4Mn9_nSZe5QzSEe8EnaUpoo4c7eX5ZiG76A4hRagw0kn3JxhLoWoSicIr1ejyFJJaXX7WpoCn6CAHq2aeOqakJxjFWIiMs25W4DPZNJmdq-MVhlkLsUTQnP63HA2oRPnp_9YRgVmA2kx_f9N4BhhLORfkEz2ee0zbqXGJu7xNia3IvrkfCdnK4CQmgu5oq9dBy7cTSsf-SbzytwkvieGC-oakx-U"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Strategy</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Wingspan</h3>
+<span class="font-label-sm text-label-sm text-secondary">Award Winner</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">1-5 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">40-70m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 2.5/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Game Card 6 -->
+<article class="bg-white border border-secondary/20 rounded-lg overflow-hidden shadow-sm card-lift flex flex-col">
+<div class="aspect-[4/3] bg-surface-container-highest relative overflow-hidden">
+<img alt="Azul" class="w-full h-full object-cover" data-alt="A close-up of colorful, resin game tiles patterned after Portuguese azulejos, laid out on a clean white player board. The tiles are vibrant with blues, oranges, and intricate geometric designs. The overall visual style is crisp and modern-minimalist, with a focus on the tactile and aesthetic beauty of the game components. Warm, soft-focus café lighting in the background creates a cozy, communal atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3BW6g4vhsX_QVX_Reccr2hzgh6ytQuJ8oHp6oYwyymQ7VkZw-KuzUtPWo1p2f33KnZ2jA9ONf2nzuxQZ3Wy4kO5SvQCrMLP_sQ2WwsgSBkWywhHUKcx2vF3w9yv6UhqMzNhMejxXEH0_WGEaEH3P1gBtzwnABWR9APuE8Cf9vKVxYsanlZiB6Cvv_HEOwmSVeXTYjpi-iZTtJEx6pxQj8AqVgMjRco4CJW2e5Hbc2Axunz0LI4jVEiTgYD07J2fqG_DW8f1HrXIg"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full">Family</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Azul</h3>
+<span class="font-label-sm text-label-sm text-secondary">Tile-laying</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label-sm text-label-sm">2-4 Players</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">30-45m</span>
+</div>
+</div>
+<div class="mt-auto flex items-center justify-between pt-4 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Complexity: 1.8/5</span>
+<button class="text-on-tertiary-fixed-variant font-label-sm text-label-sm hover:underline flex items-center gap-1">
+                            Reserve <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-on-primary font-label-sm">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high font-label-sm">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high font-label-sm">3</button>
+<span class="w-10 h-10 flex items-center justify-center">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high font-label-sm">12</button>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary full-width bottom-0">
+<div class="w-full py-16 px-10 flex flex-col md:flex-row justify-between items-start gap-8 max-w-[1200px] mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-display-lg text-display-lg text-surface">Checkmate</div>
+<p class="text-on-primary-container max-w-xs font-body-md text-body-md">Your local haven for coffee, craft, and tabletop competition. Unplug and play.</p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-widest">Connect</h4>
+<nav class="flex flex-col gap-2">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-tertiary-fixed transition-colors duration-200 outline-none focus:ring-2 focus:ring-tertiary-fixed" href="#">Contact Us</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-tertiary-fixed transition-colors duration-200 outline-none focus:ring-2 focus:ring-tertiary-fixed" href="#">Careers</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-tertiary-fixed transition-colors duration-200 outline-none focus:ring-2 focus:ring-tertiary-fixed" href="#">Gift Cards</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-widest">Legal</h4>
+<nav class="flex flex-col gap-2">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-tertiary-fixed transition-colors duration-200 outline-none focus:ring-2 focus:ring-tertiary-fixed" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-tertiary-fixed transition-colors duration-200 outline-none focus:ring-2 focus:ring-tertiary-fixed" href="#">Terms of Service</a>
+</nav>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-10 pb-8">
+<div class="pt-8 border-t border-on-primary-fixed-variant/20 font-label-sm text-label-sm text-on-primary-container/60">
+                © 2024 Checkmate Board Game Café. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

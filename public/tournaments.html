@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tournaments &amp; Events | Checkmate Board Game Café</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400..900;1,400..900&amp;family=Be+Vietnam+Pro:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#653d1e",
+            "on-primary-fixed-variant": "#364c3c",
+            "surface-container-low": "#f6f3ec",
+            "on-secondary": "#ffffff",
+            "surface-dim": "#dcdad3",
+            "inverse-on-surface": "#f3f0ea",
+            "primary-container": "#1b3022",
+            "background": "#fcf9f2",
+            "secondary": "#805533",
+            "error-container": "#ffdad6",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#31312c",
+            "surface-container": "#f0eee7",
+            "secondary-fixed": "#ffdcc5",
+            "on-tertiary-fixed-variant": "#7c2e00",
+            "on-tertiary-container": "#f26a1e",
+            "surface-container-highest": "#e5e2db",
+            "secondary-fixed-dim": "#f4bb92",
+            "on-surface-variant": "#434843",
+            "surface-container-high": "#ebe8e1",
+            "on-primary-fixed": "#0b2013",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcd",
+            "tertiary": "#2f0d00",
+            "error": "#ba1a1a",
+            "outline": "#737973",
+            "on-secondary-fixed": "#301400",
+            "on-background": "#1c1c18",
+            "primary": "#061b0e",
+            "primary-fixed-dim": "#b4cdb8",
+            "on-tertiary-fixed": "#351000",
+            "on-secondary-container": "#794e2e",
+            "surface-variant": "#e5e2db",
+            "surface-bright": "#fcf9f2",
+            "on-primary-container": "#819986",
+            "on-error": "#ffffff",
+            "on-surface": "#1c1c18",
+            "secondary-container": "#fdc39a",
+            "tertiary-fixed-dim": "#ffb595",
+            "tertiary-container": "#501b00",
+            "surface-tint": "#4d6453",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#d0e9d4",
+            "outline-variant": "#c3c8c1",
+            "surface": "#fcf9f2",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4cdb8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "container-padding-mobile": "20px",
+            "gutter": "24px",
+            "container-padding-desktop": "40px",
+            "unit": "8px",
+            "grid-columns": "12"
+          },
+          "fontFamily": {
+            "headline-md": ["Literata"],
+            "display-lg": ["Literata"],
+            "display-lg-mobile": ["Literata"],
+            "label-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-background docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center px-10 h-24">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Checkmate</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium font-body-md text-body-md hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="games.html">Library</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-secondary font-body-md text-body-md" href="tournaments.html">Tournaments</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium font-body-md text-body-md hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="menu.html">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium font-body-md text-body-md hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">About</a>
+</nav>
+<button class="bg-tertiary-container text-on-tertiary-container px-6 py-2 rounded-lg font-label-sm text-label-sm shadow-[0_4px_0_0_rgba(80,27,0,0.3)] hover:translate-y-[1px] hover:shadow-[0_2px_0_0_rgba(80,27,0,0.3)] active:translate-y-[4px] active:shadow-none transition-all duration-150">
+        Book a Table
+      </button>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-10 py-16">
+<!-- Hero Section -->
+<section class="mb-20 text-center max-w-3xl mx-auto">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-4">Competitive Play</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Upcoming Tournaments &amp; Gatherings</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Join our community for high-stakes strategy and casual workshops. Every event is hosted in our cozy library, featuring hand-crafted snacks and a focused gaming atmosphere.</p>
+</section>
+<!-- Filter/Sort Bar -->
+<div class="flex flex-wrap items-center justify-between gap-6 mb-12 border-b border-outline-variant pb-8">
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<span class="bg-primary text-on-primary px-4 py-1.5 rounded-full font-label-sm text-label-sm cursor-pointer whitespace-nowrap">All Events</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full font-label-sm text-label-sm hover:bg-surface-variant cursor-pointer transition-colors whitespace-nowrap">Strategy</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full font-label-sm text-label-sm hover:bg-surface-variant cursor-pointer transition-colors whitespace-nowrap">Card Games</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full font-label-sm text-label-sm hover:bg-surface-variant cursor-pointer transition-colors whitespace-nowrap">Workshops</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full font-label-sm text-label-sm hover:bg-surface-variant cursor-pointer transition-colors whitespace-nowrap">Beginner Friendly</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span class="font-label-sm text-label-sm">Month: November 2024</span>
+</div>
+</div>
+<!-- Tournament Feed: Bento-style Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Feature Card: Catan -->
+<div class="md:col-span-8 bg-surface border border-secondary/20 rounded-xl overflow-hidden shadow-[0_8px_24px_-12px_rgba(128,85,51,0.15)] flex flex-col md:flex-row group hover:shadow-[0_12px_32px_-10px_rgba(128,85,51,0.2)] transition-all duration-300">
+<div class="md:w-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A detailed close-up shot of a Settlers of Catan board game during an intense tournament session. The scene is set in a dimly lit, warm library with dark wooden shelves and soft ambient lighting. The game pieces are highly detailed, showing wood grain textures on the roads and settlements. The color palette consists of deep forest greens, warm ambers, and rich wood tones, evoking a sense of cozy focused competition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1PaaG-AhWgXlhK0rH0HwQYAnaHz8pfwaK6LG4gHkSx3MKbosip6zTecCZ9H6zOjrHUbXT8bBGbioRl0M02kVrZ6suCIhkQ5GrXH6NWOH2al32QjiW_GqmUgN2LeZEhhwfJYtDjlcfclkhmyGpR5sGseGwJ8MXUu9N78TUyIbt0tfjO1D-SkQVjfUq6ne5xzDslKxHXWanBp35NzJF7FcoXdfrCke-xlUkGcQXRC4O2nLmfUdDG2Rc7wE4j_evmch1a-FRvfaLDyM"/>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary font-label-sm text-label-sm px-3 py-1 rounded shadow-sm">Featured Event</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-1">Saturday, Nov 16</p>
+<h3 class="font-headline-md text-headline-md text-primary">Catan Championship: Island Masters</h3>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A full-day tournament for seasoned settlers. Compete for the title of Island Master and a share of our largest prize pool this season.</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant/30">
+<span class="block font-label-sm text-label-sm text-on-surface-variant opacity-70">Entry Fee</span>
+<span class="font-bold text-primary">$25.00</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant/30">
+<span class="block font-label-sm text-label-sm text-on-surface-variant opacity-70">Prize Pool</span>
+<span class="font-bold text-secondary">$500.00</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm uppercase">10:00 AM - 6:00 PM</span>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-sm text-label-sm hover:bg-primary/90 transition-colors active:scale-95 duration-150">Register Now</button>
+</div>
+</div>
+</div>
+<!-- Side Card: Chess Workshop -->
+<div class="md:col-span-4 bg-surface border border-outline-variant rounded-xl p-8 flex flex-col shadow-sm hover:shadow-md transition-all duration-300 group">
+<div class="mb-6 rounded-lg overflow-hidden h-48">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A focused, artistic view of a classic wooden chess board with a king piece in sharp focus. The background is a soft-focus library interior with leather-bound books and a green shaded banker's lamp. The lighting is warm and nostalgic, highlighting the polished wood of the chess pieces. The aesthetic is sophisticated and educational, perfectly matching a library café vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8TRWniGQfb-0tooYE6o0HtA5Jc0fhlCFpGNLj3LukpdWdytgLBroDJdO0XAOqvHAD5bsXJBAhJOcMX1FNylojb6eUoLbiC-I7lrJdXyQqefVKBgR4IAzPnj9-8INY_f4xjCZ62lL8mL03eVbtkcYmWrxtHZ-_YSFEthmiDbSajYu7w1-O9AVq-32vEUSaYwelVat3EJ6FTgHFaEr7QjKxgfVCm9SZjA5cQvgPV-mGd2ORwVupXpaewjLrxAV1ehC8yw660UZP2Sk"/>
+</div>
+<p class="font-label-sm text-label-sm text-secondary mb-1">Tuesday, Nov 12</p>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Chess Workshop: Opening Theory</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Improve your mid-game by mastering the first 10 moves. Led by International Master David Sinclair.</p>
+<div class="flex flex-col gap-3 mb-8">
+<div class="flex justify-between font-label-sm text-label-sm py-2 border-b border-outline-variant/30">
+<span class="text-on-surface-variant">Time</span>
+<span class="text-primary">6:30 PM - 8:30 PM</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm py-2 border-b border-outline-variant/30">
+<span class="text-on-surface-variant">Fee</span>
+<span class="text-primary">$15.00</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm py-2">
+<span class="text-on-surface-variant">Prize</span>
+<span class="text-primary">Signed Rulebook</span>
+</div>
+</div>
+<button class="w-full border-2 border-secondary text-secondary py-3 rounded-lg font-label-sm text-label-sm hover:bg-secondary/5 transition-colors active:scale-[0.98] duration-150">Secure a Spot</button>
+</div>
+<!-- Feed Item 3: Magic Night -->
+<div class="md:col-span-4 bg-surface border border-outline-variant rounded-xl p-8 flex flex-col shadow-sm hover:shadow-md transition-all duration-300">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Friday, Nov 15</p>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Magic: The Gathering - Commander Night</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Casual four-player pods for Magic enthusiasts. Bring your favorite deck and enjoy themed cocktails inspired by Ravnica.</p>
+<div class="bg-surface-container-low rounded-lg p-4 mb-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-secondary">payments</span>
+<span class="font-body-md text-body-md text-primary">$10.00 Entry</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">military_tech</span>
+<span class="font-body-md text-body-md text-primary">Promo Packs + $50 Credit</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">7:00 PM - 11:00 PM</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-label-sm text-label-sm hover:bg-primary/90 transition-colors">Register</button>
+</div>
+</div>
+<!-- Feed Item 4: Wingspan -->
+<div class="md:col-span-4 bg-surface border border-outline-variant rounded-xl p-8 flex flex-col shadow-sm hover:shadow-md transition-all duration-300">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Sunday, Nov 17</p>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Wingspan Brunch Invitational</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">A relaxed Sunday morning tournament featuring our signature bird-themed pastries and bottomless coffee.</p>
+<div class="bg-surface-container-low rounded-lg p-4 mb-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-secondary">payments</span>
+<span class="font-body-md text-body-md text-primary">$35.00 (Includes Brunch)</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">military_tech</span>
+<span class="font-body-md text-body-md text-primary">Custom Bird Tokens</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">11:00 AM - 3:00 PM</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-label-sm text-label-sm hover:bg-primary/90 transition-colors">Register</button>
+</div>
+</div>
+<!-- Feed Item 5: DnD One-Shot -->
+<div class="md:col-span-4 bg-primary text-on-primary rounded-xl p-8 flex flex-col shadow-lg border border-primary-container relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">casino</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-primary-container mb-1">Wednesday, Nov 20</p>
+<h3 class="font-headline-md text-headline-md text-surface mb-4">D&amp;D One-Shot: The Library of Echoes</h3>
+<p class="font-body-md text-body-md text-on-primary-container mb-8">A focused roleplaying experience for Level 5 characters. Perfect for busy players looking for a single-night epic.</p>
+<div class="bg-primary-container rounded-lg p-4 mb-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-on-primary-container">payments</span>
+<span class="font-body-md text-body-md text-surface">$20.00 Entry</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-primary-container">military_tech</span>
+<span class="font-body-md text-body-md text-surface">Limited Edition Dice Set</span>
+</div>
+</div>
+<div class="mt-auto">
+<div class="flex items-center gap-2 text-on-primary-container mb-4">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-label-sm text-label-sm">6:00 PM - 10:00 PM</span>
+</div>
+<button class="w-full bg-tertiary-container text-on-tertiary-container py-3 rounded-lg font-label-sm text-label-sm hover:bg-secondary-container transition-colors shadow-md">Join Adventure</button>
+</div>
+</div>
+</div>
+<!-- Newsletter/Alert Section -->
+<section class="mt-24 bg-surface-container-low rounded-2xl p-12 flex flex-col md:flex-row items-center gap-12 border border-outline-variant">
+<div class="md:w-1/2">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Never Miss a Move</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Sign up for our "Grandmaster Monthly" newsletter to get early access to tournament registrations and exclusive event announcements.</p>
+</div>
+<div class="md:w-1/2 w-full">
+<form class="flex flex-col sm:flex-row gap-3">
+<input class="flex-grow bg-surface border-0 border-b-2 border-secondary focus:ring-0 focus:border-primary px-4 py-3 rounded-t-lg font-body-md placeholder:opacity-50" placeholder="Your raven address (email)" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-sm text-label-sm hover:bg-primary/90 transition-all active:scale-95">Subscribe</button>
+</form>
+<p class="font-label-sm text-[12px] text-on-surface-variant mt-3 opacity-60">We promise no spam, only strategy tips and event invites.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-on-primary-fixed full-width bottom-0 bg-primary dark:bg-primary-container flat no shadows">
+<div class="w-full py-16 px-10 flex flex-col md:flex-row justify-between items-start gap-8 max-w-[1200px] mx-auto">
+<div class="max-w-xs">
+<div class="font-display-lg text-display-lg text-surface dark:text-surface-bright mb-6">Checkmate</div>
+<p class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant">A sanctuary for strategists, dreamers, and those who still appreciate the weight of a wooden game piece.</p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-widest">Connect</h4>
+<a class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 focus:ring-2 focus:ring-tertiary-fixed outline-none" href="#">Contact Us</a>
+<a class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 focus:ring-2 focus:ring-tertiary-fixed outline-none" href="#">Careers</a>
+<a class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 focus:ring-2 focus:ring-tertiary-fixed outline-none" href="#">Gift Cards</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-widest">Legal</h4>
+<a class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 focus:ring-2 focus:ring-tertiary-fixed outline-none" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 focus:ring-2 focus:ring-tertiary-fixed outline-none" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-10 py-8 border-t border-on-primary/10">
+<p class="font-label-sm text-label-sm text-on-primary-container dark:text-on-primary-fixed-variant opacity-60 text-center md:text-left">
+        © 2024 Checkmate Board Game Café. All rights reserved.
+      </p>
+</div>
+</footer>
+</body></html>

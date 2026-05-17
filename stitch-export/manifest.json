@@ -1,0 +1,26 @@
+﻿[
+    {
+        "title":  "Checkmate Home Page",
+        "route":  "/",
+        "file":  "index.html",
+        "screenId":  "654d2d5212db46989af9ac631782986c"
+    },
+    {
+        "title":  "Tournaments \u0026 Events",
+        "route":  "/tournaments",
+        "file":  "tournaments.html",
+        "screenId":  "838a7e4653194c3ab542fed7779eabc6"
+    },
+    {
+        "title":  "Games Library",
+        "route":  "/games",
+        "file":  "games.html",
+        "screenId":  "66e8ef5f8ae74abc8d80270d23fb1bc5"
+    },
+    {
+        "title":  "Café Menu",
+        "route":  "/menu",
+        "file":  "menu.html",
+        "screenId":  "9f500be8907641feba60a8ddc8911614"
+    }
+]
