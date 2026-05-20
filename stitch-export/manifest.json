@@ -22,5 +22,11 @@
         "route":  "/menu",
         "file":  "menu.html",
         "screenId":  "9f500be8907641feba60a8ddc8911614"
+    },
+    {
+        "title":  "About Checkmate",
+        "route":  "/about",
+        "file":  "about.html",
+        "screenId":  "d9cf449b80f7453fbd1429892ada3486"
     }
 ]
