@@ -6,13 +6,20 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..");
 const srcDir = join(root, "stitch-export");
 const publicDir = join(root, "public");
-const files = ["index.html", "games.html", "tournaments.html", "menu.html"];
+const files = [
+  "index.html",
+  "games.html",
+  "tournaments.html",
+  "menu.html",
+  "about.html",
+];
 
 const titles = {
   "index.html": "Checkmate Board Game Cafe | Where Every Move is a Memory",
   "games.html": "Board Game Library | Checkmate Board Game Cafe",
   "tournaments.html": "Tournaments & Events | Checkmate Board Game Cafe",
   "menu.html": "Cafe Menu | Checkmate Board Game Cafe",
+  "about.html": "About Us | Checkmate Board Game Cafe",
 };
 
 function wireNav(html) {
@@ -22,6 +29,8 @@ function wireNav(html) {
     ["Library", "games.html"],
     ["Tournaments", "tournaments.html"],
     ["Menu", "menu.html"],
+    ["About", "about.html"],
+    ["About Us", "about.html"],
   ];
   for (const [label, target] of links) {
     const re = new RegExp(

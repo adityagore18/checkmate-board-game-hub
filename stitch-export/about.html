@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Checkmate Board Game Café</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fcf9f2",
+                        "secondary-container": "#fdc39a",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "background": "#fcf9f2",
+                        "surface-container": "#f0eee7",
+                        "surface-tint": "#4d6453",
+                        "on-background": "#1c1c18",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#805533",
+                        "on-surface-variant": "#434843",
+                        "primary": "#061b0e",
+                        "tertiary": "#2f0d00",
+                        "on-primary-fixed-variant": "#364c3c",
+                        "surface-container-highest": "#e5e2db",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#301400",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e5e2db",
+                        "inverse-primary": "#b4cdb8",
+                        "inverse-on-surface": "#f3f0ea",
+                        "inverse-surface": "#31312c",
+                        "on-tertiary-fixed": "#351000",
+                        "on-secondary-container": "#794e2e",
+                        "outline-variant": "#c3c8c1",
+                        "surface": "#fcf9f2",
+                        "on-secondary": "#ffffff",
+                        "outline": "#737973",
+                        "tertiary-fixed": "#ffdbcd",
+                        "primary-fixed": "#d0e9d4",
+                        "surface-container-high": "#ebe8e1",
+                        "tertiary-fixed-dim": "#ffb595",
+                        "tertiary-container": "#501b00",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1c1c18",
+                        "on-primary-container": "#819986",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "on-tertiary-container": "#f26a1e",
+                        "surface-container-low": "#f6f3ec",
+                        "secondary-fixed": "#ffdcc5",
+                        "primary-container": "#1b3022",
+                        "on-primary-fixed": "#0b2013",
+                        "surface-dim": "#dcdad3",
+                        "secondary-fixed-dim": "#f4bb92"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Literata"],
+                        "headline-md": ["Literata"],
+                        "display-lg-mobile": ["Literata"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.parchment-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBEYxQUTrA1Q_JCpqWv_fClxal1kyDdjRE32gXFWcsLz2LcbbLtac-ktLURYj_BcTprWrVJV6Nq5wjbew8uvLffYwBxeFvEluVul7nTLe7eytlmW2-m0WyhsRt6eXBMyO-_3G4OPEhP9GjrhvXpSVLxvVNRiD9d9x4-Z_A38fSsTc64YgbfLSjZ09BM_NCNYyICSZEDSEV5PFK-KHZk10nL0-M3E5CN_4NsYYIVqJ-q3NW1ITvnIShNRyhaDSUnqRNq6yoDk6QvAPQ)
+    }
+.lift-on-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease
+    }
+.lift-on-hover:hover {
+    transform: translatey(-4px);
+    box-shadow: 0 12px 24px -10px rgba(128, 85, 51, 0.2)
+    }</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar Section -->
+<header class="bg-surface dark:bg-on-background border-b border-outline-variant dark:border-outline shadow-sm docked full-width top-0 sticky z-50">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center px-10 h-24">
+<div class="flex items-center gap-4">
+<img alt="Checkmate Logo" class="h-12 w-12 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ug0C5siALKeoi8ZMvkSobNPU6T9p16QkZvoIHk0sDunryt1e94iXy86eCVxMPLN9XxzjTl8NFr3WBMVvqdMwyxtKmLMbdGCcys0Fr9r__ZcYuTiwmA8mUmunzmSrWsssrsL1x979LcZIkMnojiNh3gq-OekOEaTAisheLc4W0LzykUhzED5tWNaU5HVlxm1ZVo8419VmMMIOigy-tsscXAzs5aPqQVfE3Hr_eQ34a_7EOuG_HXepy7mI2A"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Checkmate</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">Library</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">Tournaments</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 font-label-sm text-label-sm" href="#">Menu</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-secondary font-label-sm text-label-sm" href="#">About</a>
+</nav>
+<button class="bg-tertiary-container text-on-tertiary-container px-6 py-3 rounded-lg font-label-sm text-label-sm font-bold shadow-md hover:scale-105 active:scale-95 transition-all duration-150">
+                Book a Table
+            </button>
+</div>
+</header>
+<main class="parchment-texture">
+<!-- 1. Hero Section -->
+<section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-50" data-alt="A cinematic, wide shot of a cozy café interior with high wooden bookshelves reaching the ceiling, warm amber lighting from vintage lamps, and groups of people deeply engaged in board games at heavy mahogany tables. The atmosphere is quiet and studious yet communal, with the rich tones of forest green and polished wood dominating the aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABVqS7dppSbwrq8_4ARyRWdgn1TWem9JByFE_ZV91NqO62FdFQFOT-Tr4UXkRfDs70N6Gj0QvWMxVd01FuEFkyi7XqgggvfKxJwpYaFBhDTVMQjbsvwrjxM1FoiVDxv4TONTk25gIVOAqZFW9byf6Or1njNblQEZiOfKgfIXpSKhsQB4UNCbEv9NP53HoybNXv1ZfsQzIYDJwSBZxyVLNlvuBQR0wkp9gMPCNbpnj69wMQFASv7mb-uueA--wmCALy1e2jtEqb5lQ"/>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-surface-bright mb-6 drop-shadow-lg">
+                    Every Move is a Memory.
+                </h1>
+<p class="font-body-lg text-body-lg text-surface-container-high max-w-2xl mx-auto mb-10 opacity-90 leading-relaxed">
+                    Welcome to Checkmate, where the digital world fades away and the tactile joy of tabletop strategy takes center stage in a space built for connection.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-secondary text-on-secondary rounded-lg font-label-sm text-label-sm shadow-xl hover:bg-opacity-90 transition-all">Explore the Library</button>
+<button class="px-8 py-4 border-2 border-surface-bright text-surface-bright rounded-lg font-label-sm text-label-sm hover:bg-surface-bright hover:text-primary transition-all">Our Story</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-surface-bright text-4xl">keyboard_arrow_down</span>
+</div>
+</section>
+<!-- 2. Our Story Section -->
+<section class="py-24 px-10 max-w-[1200px] mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<h2 class="font-display-lg text-headline-md text-primary uppercase tracking-widest opacity-60">The Beginning</h2>
+<h3 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-background">A Shared Love for the Game</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Checkmate was born from a simple observation: in an increasingly digital world, the moments we truly cherish are the ones spent face-to-face. Founded in 2021 by a group of lifelong strategy enthusiasts, we envisioned a sanctuary that felt less like a commercial space and more like a collector's personal library.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        We spent months sourcing over 800 titles, from pre-war classics to the latest indie crowdfunding gems. Our mission was never just to rent out boxes; it was to foster a community of thinkers, dreamers, and playful rivals.
+                    </p>
+</div>
+<div class="relative group">
+<div class="absolute inset-0 bg-secondary-fixed-dim rounded-xl -rotate-3 group-hover:rotate-0 transition-transform duration-500"></div>
+<img class="relative rounded-xl shadow-2xl z-10 w-full h-[500px] object-cover" data-alt="A detailed close-up of a vintage chess set on a dark wood table, with out-of-focus shelves of board games in the background. The lighting is soft and golden, highlighting the grain of the wood and the worn edges of old game boxes, creating a nostalgic and premium feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDilykf2EFEVIXFwU_aoKNWophrYgC1hH8EVRAZdE1rJgeOmrXiYK4fw34GSTH4wUMdtt5iCU1P8tcWJuN6teTNkR8gOR6Rstv_4pM2tl2Vgk6kDXWaS8eaNEcN3Pj9B3M3odmiNCHUHxsChpf3trs5A-EjKVsFKimNhqbbIxEnJyhcvkVNQVacb4hsM1DGUbuzKFW4qijN7ZDhFXBFSg71amj-GNZmZBrl-P-6Uj6TT7jsPNqa9PngYtkI83PsYRrEfwEsTecElUU"/>
+</div>
+</div>
+</section>
+<!-- 3. The Space Section (Asymmetric Bento Grid) -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-[1200px] mx-auto px-10">
+<div class="mb-16 text-center">
+<h2 class="font-display-lg text-display-lg text-primary mb-4">A Sanctuary for Strategy</h2>
+<p class="font-body-lg text-on-surface-variant">Every corner of Checkmate is designed to enhance your focus and comfort.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Main Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-10 flex flex-col justify-end relative overflow-hidden lift-on-hover border border-outline-variant">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Interior of a luxury café with high ceilings and tall windows. Deep forest green walls are lined with floor-to-ceiling wooden bookshelves filled with board games. Large mahogany tables are spaced out generously, each with a small brass lamp casting a warm glow, creating an atmosphere of unhurried elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqKJ2hpI4YFr2eBe_tiCpVoif1n8g9TwAnKfSVhmmJYdvj2HUSuoh_6tAiCur4UmcF1yZwe412n2ktEh75i7xJ6mcqcC3lw50s70lHmnnDmIzX3hwleW0ZsiMODP9G6OVwGgEbYj4XrO88bdpy-q_ZQmyGLOcXsfS8A4xz7K0IAot8DnSYznXOw9yJ39N33DNFB3-uy8FcpxK8KXPw2bgqCY5GSk2V1S8AaLWWX3LjkvUrOz32wV_E1iw5CNIMkl1snQe6VibwsCw"/>
+<div class="relative z-10">
+<h4 class="font-display-lg text-headline-md text-primary mb-4">The Custom Tables</h4>
+<p class="font-body-md text-on-surface-variant">Our heavy mahogany tables were handcrafted specifically for gamers. They feature recessed playing surfaces, pull-out drink holders, and "felt-touch" inserts for maximum tile-placing satisfaction.</p>
+</div>
+</div>
+<!-- Top Right -->
+<div class="md:col-span-5 bg-primary-container text-surface-bright rounded-xl p-8 flex flex-col justify-center lift-on-hover">
+<span class="material-symbols-outlined text-4xl mb-6 text-secondary-fixed">coffee</span>
+<h4 class="font-display-lg text-headline-md mb-4">Artisanal Sips</h4>
+<p class="font-body-md opacity-80">Our coffee program is as serious as a grandmaster's opening. We feature single-origin beans and a "Quiet Menu" of snacks designed to be eaten without messy fingers—perfect for game preservation.</p>
+</div>
+<!-- Bottom Left -->
+<div class="md:col-span-5 bg-secondary-container rounded-xl p-8 lift-on-hover flex flex-col justify-center">
+<h4 class="font-display-lg text-headline-md text-on-secondary-fixed mb-4">The Library Vault</h4>
+<p class="font-body-md text-on-secondary-fixed-variant">800+ titles categorized by mechanics, complexity, and play-time. From casual party games to 8-hour epic conquests, your next obsession is already on our shelf.</p>
+</div>
+<!-- Bottom Right -->
+<div class="md:col-span-7 bg-surface-container-highest rounded-xl p-8 border border-outline-variant flex items-center justify-between lift-on-hover">
+<div class="max-w-[60%]">
+<h4 class="font-display-lg text-headline-md text-primary mb-2">Atmospheric Soundscape</h4>
+<p class="font-body-md text-on-surface-variant">We curate low-fi acoustic and ambient jazz playlists to maintain a focused yet unhurried vibe.</p>
+</div>
+<div class="text-6xl text-primary opacity-20">
+<span class="material-symbols-outlined text-6xl">music_note</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Meet the Team (Grandmasters) -->
+<section class="py-24 px-10 max-w-[1200px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="font-display-lg text-display-lg text-on-background mb-4">The Grandmasters</h2>
+<p class="font-body-lg text-on-surface-variant">Not just staff—teachers. Our team knows the rules to every game in our library so you don't have to spend your night reading manuals.</p>
+</div>
+<button class="flex items-center gap-2 font-label-sm text-secondary hover:underline">
+                    View full team <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+<img class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A professional portrait of a smiling man in his late 20s with a neat beard, wearing a forest green apron. He is holding a modern board game box with a knowing look. The lighting is warm and cinematic, suggesting he is a friendly expert ready to help." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfN8nhhn4qzLPpUiIfJ4wicLOBPHg2FiJm9dv9MWPAMoBJ5Kbs86MwNL94aJ0XuJsy0OLT1zANxieSqnVwAqz0342CKCBI9D1d3P7IDFwemBR-eQoxHp15k3zr5tH-jOkO_b623rkw83DZbAzF2Da9g0qf0aYFfcDBNzUJ-nbn-he9aegCUeVAsBKlcGqxMuLuWB8-kKNYjKLBpf7P0cEbz-9FKzlIis1FbaXLLod17ZYCQo2Q-yxrCm83aPw8mAcDLuvExmgXsYo"/>
+</div>
+<h4 class="font-display-lg text-headline-md text-on-background">Julian</h4>
+<p class="font-label-sm text-primary uppercase tracking-tighter mb-2">Expert in: Euro-Strategy</p>
+<p class="font-body-md text-on-surface-variant">"I can teach you the rules to 'Spirit Island' in under 10 minutes. Challenge accepted?"</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group">
+<div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+<img class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A professional portrait of a woman in her 30s with vibrant energy, wearing a forest green cafe uniform. She is leaning against a shelf of colorful games, smiling warmly. The aesthetic is clean, well-lit, and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQYJNQgGgmMC5svnoxvuGK6lE8sGDM9fFOia0u0NiJIIGSpxWsSQ6Xg4J1Ik_qM_0HwhmZvgxSaN6GmKViw3bWDrN-yTgUzo8PjfSIq7QrtFqY4qDNL0xG3LLp1dWiZKyTW5NEroDZu9j6iHKF2VBFmThPtCdGj4XSLh-pc2Mwsy6l0nUZSCvryli_hXNBDEXm4s5toKs-ri6t6w1qXmcG4R1-E6QfsZ8-F_4Y0p4ugCf9ZsUz5bxQf4gRL9I2_HlQ1xVu97oCmDs"/>
+</div>
+<h4 class="font-display-lg text-headline-md text-on-background">Elena</h4>
+<p class="font-label-sm text-primary uppercase tracking-tighter mb-2">Expert in: Social Deduction</p>
+<p class="font-body-md text-on-surface-variant">"I love watching a table of friends realize there's a traitor among them. It's beautiful chaos."</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+<img class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Portrait of an older gentleman with distinguished gray hair and glasses, wearing a simple button-down shirt. He has a welcoming, sage-like presence, holding a wooden game piece carefully. The background shows a soft-focus library." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcGvl_EH2Z3rJmbhKCG-pd1dl0O2TkjepafjCERzNUKUcBjgRM9xlQqQ47skgJmD9TqvoSZx3eMM5KuuHB66w6dsPx8Y0fEwsNYXu1z9J-vn5j-iHXRxrNALEMNx3uV_ST3UeKyILmK9lZ-VXefh3HyWY5IHH8Vs9TEFGue4nF9nyc91fvqFXWXiTjOc-V8jNkSm2PW34rRTBSL6Loxcdjc526QvsnXBV_aUQhPNMAuZiUG-kKREyivVC0PxVSF5yJXUiVHrOtDZw"/>
+</div>
+<h4 class="font-display-lg text-headline-md text-on-background">Marcus</h4>
+<p class="font-label-sm text-primary uppercase tracking-tighter mb-2">Expert in: Classics &amp; Abstract</p>
+<p class="font-body-md text-on-surface-variant">"Go, Chess, Backgammon. The ancient games are still the most elegant. I'll show you why."</p>
+</div>
+</div>
+</section>
+<!-- 5. Our Values Section -->
+<section class="py-24 bg-primary text-surface-bright">
+<div class="max-w-[1200px] mx-auto px-10">
+<div class="grid md:grid-cols-3 gap-16">
+<div class="space-y-4">
+<div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-surface-bright" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h4 class="font-display-lg text-headline-md">Community</h4>
+<p class="font-body-md opacity-70">We believe in creating a 'third place' where everyone is welcome. No screen time, just real time with real people.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-surface-bright" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<h4 class="font-display-lg text-headline-md">Strategy</h4>
+<p class="font-body-md opacity-70">Play is the highest form of research. We celebrate the critical thinking and problem-solving that games inspire.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-surface-bright" style="font-variation-settings: 'FILL' 1;">hardware</span>
+</div>
+<h4 class="font-display-lg text-headline-md">Craft</h4>
+<p class="font-body-md opacity-70">From the finish on our tables to the quality of our espresso, we obsess over the details so you can focus on the board.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-primary dark:bg-on-primary-fixed w-full py-16 px-10 border-t border-primary-container">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+<div class="space-y-6">
+<div class="font-display-lg text-display-lg text-surface dark:text-surface-bright">Checkmate</div>
+<p class="font-body-md text-on-primary-container dark:text-on-primary-fixed-variant max-w-xs opacity-80">
+                    A boutique board game café located in the heart of the city. Join us for a game, a coffee, or a connection.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="space-y-4">
+<h5 class="font-label-sm text-secondary-fixed uppercase tracking-wider">Explore</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">Library</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">Tournaments</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">Menu</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-sm text-secondary-fixed uppercase tracking-wider">Company</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">About Us</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">Careers</a>
+<a class="text-on-primary-container dark:text-on-primary-fixed-variant hover:text-tertiary-fixed transition-colors duration-200 font-body-md" href="#">Contact Us</a>
+</nav>
+</div>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-sm text-secondary-fixed uppercase tracking-wider">Stay in Play</h5>
+<form class="flex gap-2">
+<input class="bg-primary-container border-0 border-b-2 border-secondary-fixed text-surface px-4 py-2 focus:ring-0 focus:border-tertiary-fixed transition-all w-full md:w-64 placeholder:opacity-50" placeholder="Email address" type="email"/>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-lg font-label-sm text-label-sm hover:scale-105 transition-transform">Join</button>
+</form>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-16 pt-8 border-t border-primary-container flex flex-col md:flex-row justify-between items-center gap-4 text-on-primary-container dark:text-on-primary-fixed-variant font-label-sm">
+<p>© 2024 Checkmate Board Game Café. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-tertiary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-tertiary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-tertiary-fixed transition-colors" href="#">Gift Cards</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal interaction
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
